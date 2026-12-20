@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey there, I'm QuantumMind65 🎨
 
-<!--
-**QuantumMind65/QuantumMind65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer. Weekend hacker.
 
-Here are some ideas to get you started:
+I'm a test automation engineer. One more refactor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- `Go`
+- `HTML & CSS`
+- `TypeScript & Node.js`
+- `Rust & WebAssembly`
+- `SQL & PostgreSQL`
+- `Rust`
+- `Scala`
+
+## When I'm not coding
+
+- Loves cats and music
+- A firm believer in good documentation
+
+## Who am I
+
+- 🌱 Learning Danish and Mandarin
+- 🎯 Interested in developer tooling and open source
+- 🔭 Currently building a data pipeline
+- 💬 Ask me about side projects
